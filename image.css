@@ -1,0 +1,125 @@
+body{
+    background-image: url(sky.jpg);
+    
+}
+.box{
+    display: flex;
+    justify-content: center;
+    font-size: larger;
+    color: black;
+    font-weight: bolder;
+}
+.head1{
+    background-color: orange;
+    margin-right: 4px;
+}
+.head2{
+    background-color: white;
+    margin-right: 4px;
+}
+.head3{
+    background-color: green;
+}
+.sun{
+    height: 100px;
+    width: 100px;
+    margin-top: 80px;
+    position: relative;
+}
+#sun{
+    animation-name: float;
+    animation-duration: 40s;
+    animation-timing-function: linear;
+    left: 1200px;
+
+}
+@keyframes float {
+    0% { right: 80px; }
+    100% { left: -100px;}    
+}
+.car {
+    position: relative;
+    margin-top: -50px;
+    height: 130px;
+    width: 350px;
+    margin-left: 250px;
+}
+.road{
+    margin-top: -65px;
+}
+.flag{
+    height: 60px;
+    width: 70px;
+    position: relative;
+    z-index: 1;
+    margin-bottom: 100px;
+    margin-left: 790px; 
+    margin-top: -200px;
+
+}
+.wheel1{
+    height: 55px;
+    width: 55px;
+    margin-left: 150px;
+    animation-name: wheel;
+    animation-duration: 2s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+    position: relative;
+    left: 385px;
+    top: -130px;
+    z-index: 1;
+}
+
+@keyframes wheel{
+    0%{
+        transform: rotate(0deg);
+    }
+    100%{
+        transform: rotate(360deg);
+    }
+}
+.wheel2{
+    height: 55px;
+    width: 55px;
+    margin-left: 150px;
+    animation-name: wheel4;
+    animation-duration: 2s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+    position: relative;
+    left: 390px;
+    top: -130px;
+    z-index: 1;
+}
+
+@keyframes wheel4{
+    0%{
+        transform: rotate(0deg);
+    }
+    100%{
+        transform: rotate(360deg);
+    }
+}
+.backside{
+    background-image: url(road.jpg);
+
+    height: 210px;
+    width: 500%;
+    position: relative;
+    background-repeat: repeat;
+    background-size: cover;
+    animation-name: road;
+    animation-duration: 10s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+    margin-top: -160px;
+}
+@keyframes road{
+    0%{
+        right: 0%;
+    }
+    100%{
+        right: 100%;
+    }
+}

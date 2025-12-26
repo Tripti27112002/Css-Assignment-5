@@ -1,0 +1,101 @@
+*{
+    background-color: yellow;
+}
+.a1{
+    text-align: center;
+}
+#container {
+    display: flex;
+    flex-direction: row; }
+li{
+    margin-left: 400px;
+}
+
+.box1{
+    width: 100px;
+    height: 100px;
+    background-color: gray;
+    margin: 30px 40px;
+    animation-name: start1;
+    animation-duration: 5s;
+    animation-iteration-count: infinite;
+}
+@keyframes start1 {
+    0%{ transform: skewX(20deg);}
+    50%{transform: skewX(-20deg);}
+    100%{transform: skewX(20deg);}
+}
+
+.box2{
+    width: 100px;
+    height: 100px;
+    background-color: rgb(15, 118, 150);
+    margin: 30px 40px;
+    animation-name: start2;
+    animation-duration: 5s;
+    animation-iteration-count: infinite;
+}
+@keyframes start2 {
+    0%{ transform: skewY(20deg);}
+    50%{transform: skewY(-20deg);}
+    100%{transform: skewY(20deg);}}
+
+.box3{
+    width: 100px;
+    height: 100px;
+    background-color: grey;
+    margin: 30px 40px;
+    animation-name: start3;
+    animation-duration: 5s;
+    animation-iteration-count: infinite;
+}
+@keyframes start3 {
+    0%{ transform: rotate(0deg);}
+    50%{transform: rotate(360deg);}
+    100%{transform: rotate(0deg);}}
+
+.box4 {
+    width: 100px;
+    height: 100px;
+    background-color: rgb(22, 212, 197);
+    margin: 30px 40px;
+    animation-name: start4;
+    animation-duration: 5s;
+    animation-iteration-count: infinite;
+}
+@keyframes start4 {
+    0%{ transform: scaleY(1.0);}
+    50%{transform: scaleY(0.5);}
+    100%{transform: scaleY(1.0);}}
+
+.box5 {
+    width: 100px;
+    height: 100px;
+    background-color: red;
+    margin: 30px 40px;
+    animation-name: start5;
+    animation-duration: 5s;
+    animation-iteration-count: infinite;
+}
+@keyframes start5 {
+    0%{ transform: scaleX(1.0);}
+    50%{transform: scaleX(0.5);}
+    100%{transform: scaleX(1.0);}}
+
+.box6{
+    width: 100px;
+    height: 100px;
+    background-color: green;
+    margin: 30px 40px;
+    animation-name: start3;
+    animation-duration: 5s;
+    animation-iteration-count: infinite;
+}
+@keyframes start3 {
+    0%{ transform: rotate(0deg);}
+    50%{transform: rotate(90deg);}
+    100%{transform: rotate(0deg);}}
+
+a{
+    text-align: center;
+}
